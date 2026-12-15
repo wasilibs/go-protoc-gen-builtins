@@ -3,10 +3,10 @@ module build
 go 1.26.7
 
 require (
-	github.com/curioswitch/go-build v0.10.0
+	github.com/curioswitch/go-build v0.11.0
 	github.com/goyek/goyek/v3 v3.0.1
 	github.com/goyek/x v0.4.0
-	github.com/wasilibs/tools v0.0.0-20261124022220-c7820b2b76a6
+	github.com/wasilibs/tools v0.0.0-20261208031407-4ac9f8d1e3be
 )
 
 require (
